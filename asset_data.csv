@@ -1,0 +1,4 @@
+timestamp,asset_id,temperature,vibration
+2026-12-20 09:00:39,Asset-2,72.61,0.82
+2026-12-20 09:00:49,Asset-5,23.96,1.69
+2026-12-20 09:00:59,Asset-4,24.3,1.59
